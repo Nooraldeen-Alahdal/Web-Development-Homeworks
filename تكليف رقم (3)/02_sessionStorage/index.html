@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>شرح sessionStorage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="nav-back">
+            <a href="../index.html">← العودة إلى الفهرس</a>
+        </div>
+        <h2>تطبيق sessionStorage: حفظ صفحة مؤقتة</h2>
+        <p>عدد مرات تحديث هذا التبويب: <span class="badge" id="visitCounter">0</span></p>
+        <p>اكتب بياناتك، اضغط F5 (ستبقى)، ثم افتح نفس الرابط في تبويب جديد (ستبدأ من الصفر).</p>
+        <input type="text" id="fullName" placeholder="الاسم الكامل..." oninput="saveDraft()" />
+        <textarea id="notes" rows="4" placeholder="ملاحظاتك المؤقتة..." oninput="saveDraft()"></textarea>
+        <button onclick="submitForm()">إرسال النموذج ومسح الجلسة</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

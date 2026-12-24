@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>شرح أساسيات jQuery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav-back">
+        <a href="../index.html">← العودة إلى الفهرس</a>
+    </div>
+    <h1>تطبيق عملي: أساسيات مكتبة jQuery</h1>
+    <p class="subtitle">القاعدة الذهبية في jQuery: <code>$(selector).action()</code> — اختر العنصر ثم نفذ عليه الحدث أو الدالة</p>
+
+    <!-- 1. المحددات والتلاعب بالمحتوى -->
+    <div class="section">
+        <h3>1. المحددات وتغيير النصوص والتنسيق (<code>text</code>, <code>html</code>, <code>css</code>, <code>toggleClass</code>)</h3>
+        <p id="demoText">هذا نص تجريبي يمكن تغييره أو تنسيقه بسطر واحد في jQuery.</p>
+        <button id="btnChangeText">تغيير النص (.text)</button>
+        <button id="btnChangeHtml">إضافة وسم HTML (.html)</button>
+        <button id="btnToggleClass" class="secondary">تبديل التنسيق (.toggleClass)</button>
+        <button id="btnCss" class="danger">تغيير اللون مباشرة (.css)</button>
+    </div>
+
+    <!-- 2. التأثيرات والحركة -->
+    <div class="section">
+        <h3>2. دوال التأثيرات البصرية (<code>hide</code>, <code>show</code>, <code>fadeToggle</code>, <code>slideToggle</code>)</h3>
+        <button id="btnHide">إخفاء (.hide)</button>
+        <button id="btnShow">إظهار (.show)</button>
+        <button id="btnFade" class="secondary">تلاشي (.fadeToggle)</button>
+        <button id="btnSlide" class="secondary">انزلاق (.slideToggle)</button>
+        <div id="effectBox" class="box">صندوق التأثيرات - راقب كيف يتفاعل مع دوال jQuery!</div>
+    </div>
+
+    <!-- 3. الأحداث التفاعلية -->
+    <div class="section">
+        <h3>3. الأحداث التفاعلية مع حقول الإدخال (<code>keyup</code>, <code>focus</code>, <code>blur</code>, <code>val</code>)</h3>
+        <input type="text" id="liveInput" placeholder="اكتب اسمك هنا..." />
+        <p>المعاينة الفورية: <strong id="livePreview">---</strong></p>
+    </div>
+
+    <!-- 4. إضافة وحذف العناصر ديناميكياً -->
+    <div class="section">
+        <h3>4. إضافة وحذف العناصر ديناميكياً (<code>append</code>, <code>on</code>, <code>remove</code>)</h3>
+        <input type="text" id="studentItem" placeholder="أدخل اسم طالب جديد..." />
+        <button id="btnAddStudent">إضافة للقائمة (.append)</button>
+        <ul id="studentsList">
+            <li><span>أحمد علي</span> <button class="danger delete-btn">حذف</button></li>
+            <li><span>سارة محمد</span> <button class="danger delete-btn">حذف</button></li>
+        </ul>
+    </div>
+
+    <!-- استدعاء مكتبة jQuery عبر CDN (أو استبدلها بالملف المحلي jquery-3.7.1.min.js) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
